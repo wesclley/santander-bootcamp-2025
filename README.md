@@ -25,4 +25,4 @@ Este repositório contém a resolução dos desafios práticos propostos durante
 **O que faz:** Implementação de uma classe genérica para representar heróis com propriedades como nome, idade e tipo (guerreiro, mago, etc.) e um método de ataque personalizado.
 - **Conceitos aplicados:** Programação Orientada a Objetos (POO), Classes e Métodos.
 
----
+--- 

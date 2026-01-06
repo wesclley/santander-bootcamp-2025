@@ -39,4 +39,4 @@ const meuNinja = new Heroi("Hanzo", 30, "ninja");
 // Chamando o método atacar para cada um
 meuMago.atacar();      // Saída: O mago atacou usando magia
 meuGuerreiro.atacar(); // Saída: O guerreiro atacou usando espada
-meuNinja.atacar();     // Saída: O ninja atacou usando shuriken
+meuNinja.atacar();     // Saída: O ninja atacou usando shuriken 

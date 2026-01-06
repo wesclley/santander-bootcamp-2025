@@ -20,4 +20,4 @@ if (Xp <= 1000) {
     rank = "Radiante";
 }
 
-console.log("O Herói " + Name + " está no nível de " + rank);
+console.log("O Herói " + Name + " está no nível de " + rank); 

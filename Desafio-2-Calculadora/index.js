@@ -33,3 +33,4 @@ function calcularNivel(vitorias, derrotas) {
     };
 }
 
+ 
